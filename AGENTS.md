@@ -5,3 +5,4 @@
 - use subagents with fresh contexts and concise focused prompts to execute multiple commands or changes. simple queries do not need a sub agent if fast. original chat should try to ask user questions needed for sub agent before starting subagent
 - prefer using commands on $PATH over specifying full paths to get desired version. Ask the user if you are unable to get the necessary version or dependencies. always try to run commands from the root of each respective project folder or workspace rather than directly from subfolders.
 - Prompt the user before adding references to something under an internal org (or the org/scope itself) that was not previously mentioned by the project. Discuss with the user a strategy for securely distributing logic across appropriate scopes
+- prefer default os browser to reuse existing cookies unless instructed otherwise. if default browser shares cookies with in-app browser then you can use in-app.
